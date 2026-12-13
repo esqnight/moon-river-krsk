@@ -56,6 +56,19 @@
     plus.onclick=()=>change(1);
     change(0);
   });
+  document.querySelectorAll('[data-day]').forEach(link=>{
+    link.onclick=()=>{
+      const start=new Date(today()+'T00:00:00Z');
+      const day=Number(link.dataset.day);
+      start.setUTCDate(start.getUTCDate()+(day-start.getUTCDay()+7)%7);
+      date.min=today();
+      date.value=start.toISOString().slice(0,10);
+      values[0]=day===5?2:3;
+      steps[0].querySelector('output').value=values[0];
+      steps[0].querySelector('button').disabled=false;
+      update();
+    };
+  });
   date.oninput=update;
   checks.forEach(input=>input.onchange=update);
   book.onclick=()=>{

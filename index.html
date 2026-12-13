@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/experience.css">
 <script defer src="js/pricing.js"></script>
 <script defer src="js/booking.js"></script>
 <script defer src="js/gallery.js"></script>
@@ -21,28 +22,40 @@
 <a class="btn outline" href="#weekend">Забронировать даты</a>
 </div></header>
 <main>
-<section class="hero">
-<canvas aria-hidden="true"></canvas>
-<div class="wrap split">
-<div class="intro">
+<section class="hero" aria-label="Moon River">
+<img class="scene" src="assets/images/hero-dome.jpg" alt="Светящийся купол и&nbsp;сосны у&nbsp;воды" fetchpriority="high">
+<div class="glow"></div><canvas aria-hidden="true"></canvas>
+<div class="wrap intro">
 <div class="label">Загородный глэмпинг</div>
 <h1>Панорамный геокупол и&nbsp;горячий чан на&nbsp;берегу Маны</h1>
 <p>Уединённый отдых в&nbsp;20&nbsp;минутах от&nbsp;Красноярска. Тёплая сфера с&nbsp;видом на&nbsp;лес, растопленный чан на&nbsp;дровах и&nbsp;своя костровая зона без лишних глаз.</p>
+<div class="actions"><a class="btn primary" href="#weekend"><svg aria-hidden="true" viewBox="0 0 24 24" class="calendar"><path d="M3 6q0-2 2-2h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2ZM7 2v4m10-4v4M3 10h18M7 14h.5m4.5 0h.5m4.5 0h.5M7 17h.5m4.5 0h.5"/></svg> Рассчитать уикенд</a><a class="btn" href="https://vk.com" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" class="vk"><path d="M1 5h4c.5 5 3 8 5 9V5h4v5c3-.3 5-4 5-5h4q-1 5-5 7 4 2 6 7h-4q-2-4-6-5v5Q2 19 1 5"/></svg> Написать в&nbsp;ВК</a></div>
+<div class="glass">
 <div class="facts">
-<div><svg aria-hidden="true" viewBox="0 0 24 24" class="route"><path d="M9 7a3 3 0 1 0-6 0c0 2 3 5 3 5s3-3 3-5ZM22 14a3 3 0 1 0-6 0c0 2 3 5 3 5s3-3 3-5ZM6 15a3 3 0 0 0 0 6h8M13 6h3"/></svg><div><strong>20 КМ</strong>от&nbsp;города</div></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" class="route"><path d="M9 7a3 3 0 1 0-6 0c0 2 3 5 3 5s3-3 3-5ZM22 14a3 3 0 1 0-6 0c0 2 3 5 3 5s3-3 3-5ZM6 15a3 3 0 0 0 0 6h8M13 6h3"/></svg><div><strong>20 КМ</strong>от&nbsp;Красноярска</div></div>
 <div><svg aria-hidden="true" viewBox="0 0 24 24" class="users"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 21v-2q0-5 7-5t7 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg><div><strong>ДО&nbsp;4 ГОСТЕЙ</strong>в&nbsp;куполе</div></div>
 <div><svg aria-hidden="true" viewBox="0 0 24 24" class="sun"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><div><strong>365 ДНЕЙ</strong>круглый год</div></div>
 </div>
-<div class="actions"><a class="btn primary" href="#weekend"><svg aria-hidden="true" viewBox="0 0 24 24" class="calendar"><path d="M3 6q0-2 2-2h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2ZM7 2v4m10-4v4M3 10h18M7 14h.5m4.5 0h.5m4.5 0h.5M7 17h.5m4.5 0h.5"/></svg> Рассчитать уикенд</a><a class="btn" href="https://vk.com" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" class="vk"><path d="M1 5h4c.5 5 3 8 5 9V5h4v5c3-.3 5-4 5-5h4q-1 5-5 7 4 2 6 7h-4q-2-4-6-5v5Q2 19 1 5"/></svg> Написать в&nbsp;ВК</a></div>
+<div class="windows">
+<span>Ближайшие окна</span><a href="#weekend" data-day="5">Пт–Вс</a><a href="#weekend" data-day="1">Пн–Чт</a>
+<strong>от&nbsp;7&nbsp;000&nbsp;₽</strong>
 </div>
-<div class="gallery" role="region" aria-label="Фотогалерея" tabindex="0">
-<img src="assets/images/dome.jpg" alt="Светящийся геокупол среди деревьев и&nbsp;кресла у&nbsp;костра" fetchpriority="high">
-<button class="circle expand" aria-label="Увеличить фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="expand"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
-<div class="controls"><div class="counter" aria-live="polite"><span>01</span><i></i>05</div>
+<small>Свободные даты подтвердим в&nbsp;ВК.</small>
+</div>
+</div>
+<div class="wrap rail"><a href="#evening">↓ <span>Ваш вечер на&nbsp;Мане</span></a><div class="controls"><div class="counter" aria-live="polite"><span>01</span><i></i>04</div>
 <button class="circle prev" aria-label="Предыдущее фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-<button class="circle next" aria-label="Следующее фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
-</div>
-</div>
+<button class="circle next" aria-label="Следующее фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div></div>
+</section>
+<section class="wrap block" id="evening">
+<div class="label">От&nbsp;заезда до&nbsp;завтрака</div>
+<h2>Ваш вечер на&nbsp;Мане</h2>
+<ol class="timeline">
+<li><time>15:00</time><h3>Заезд без суеты</h3><p>Оставляете машину на&nbsp;парковке. В&nbsp;куполе уже тепло, а&nbsp;за&nbsp;панорамным окном — сосны и&nbsp;река.</p></li>
+<li><time>18:30</time><h3>Ужин на&nbsp;живом огне</h3><p>Выкладываете стейки и&nbsp;овощи на&nbsp;решётку. За&nbsp;спиной потрескивают дрова. Мангал и&nbsp;вся поляна сегодня ваши.</p></li>
+<li><time>21:00</time><h3>Горячий чан под звёздами</h3><p>В&nbsp;воде покачиваются ветки пихты и&nbsp;кружки грейпфрута. Над Маной стелется пар, сквозь верхушки сосен видны звёзды.</p></li>
+<li><time>10:00</time><h3>Утро с&nbsp;видом на&nbsp;лес</h3><p>Просыпаетесь под шелест хвои. Завариваете кофе и&nbsp;выходите на&nbsp;террасу с&nbsp;горячей кружкой в&nbsp;ладонях.</p></li>
+</ol>
 </section>
 <section class="wrap block" id="weekend">
 <div class="label">Стоимость проживания</div>
@@ -78,6 +91,25 @@
 <article><img loading="lazy" src="assets/images/fire.jpg" alt="Своя мангальная и&nbsp;костровая зона"><h3>Своя мангальная и&nbsp;костровая зона</h3><p>Для ужина есть место под гриль. Вечером загораются гирлянды, у&nbsp;огня стоят кресла. Вся площадка только для вас.</p></article>
 <article><img loading="lazy" src="assets/images/bath.jpg" alt="Комфорт как в&nbsp;отеле"><h3>Комфорт как в&nbsp;отеле</h3><p>Собственный санузел и&nbsp;тёплый душ внутри купола. Полотенца, посуда и&nbsp;всё для чая уже на&nbsp;месте.</p></article></div>
 </section>
+<section class="wrap block">
+<div class="label">Фотогалерея</div><h2>Moon River в&nbsp;деталях</h2>
+<div class="mosaic">
+<button aria-haspopup="dialog"><img loading="lazy" src="assets/images/panorama.jpg" alt=""><span>Сосны за&nbsp;панорамным окном</span><svg aria-hidden="true" viewBox="0 0 24 24" class="enlarge"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<button aria-haspopup="dialog"><img loading="lazy" src="assets/images/fir.jpg" alt=""><span>Пихта и&nbsp;грейпфрут в&nbsp;горячем чане</span><svg aria-hidden="true" viewBox="0 0 24 24" class="enlarge"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<button aria-haspopup="dialog"><img loading="lazy" src="assets/images/embers.jpg" alt=""><span>Вечер у&nbsp;костра</span><svg aria-hidden="true" viewBox="0 0 24 24" class="enlarge"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<button aria-haspopup="dialog"><img loading="lazy" src="assets/images/room.jpg" alt=""><span>Внутри купола</span><svg aria-hidden="true" viewBox="0 0 24 24" class="enlarge"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+</div>
+</section>
+<section class="wrap block faq">
+<div><div class="label">Частые вопросы</div><h2>Перед поездкой</h2></div>
+<div>
+<details name="faq"><summary>Тепло&nbsp;ли в&nbsp;куполе зимой и&nbsp;в&nbsp;межсезонье?</summary><p>Мы&nbsp;принимаем гостей круглый год. К&nbsp;заезду прогреваем купол, температуру поддерживает климат-контроль. Внутри есть тёплый пол.</p></details>
+<details name="faq"><summary>Сколько времени топится чан и&nbsp;нужно&nbsp;ли заказывать его заранее?</summary><p>На&nbsp;растопку уходит несколько часов. Чем холоднее на&nbsp;улице, тем больше времени нужно. При бронировании скажите, к&nbsp;какому часу хотите в&nbsp;чан, и&nbsp;мы&nbsp;согласуем время.</p></details>
+<details name="faq"><summary>Можно&nbsp;ли приехать с&nbsp;детьми или питомцем?</summary><p>В&nbsp;куполе до&nbsp;четырёх мест. Укажите возраст детей и&nbsp;сколько спальных мест понадобится. Если берёте питомца, расскажите о&nbsp;нём до&nbsp;предоплаты, чтобы согласовать размещение.</p></details>
+<details name="faq"><summary>Есть&nbsp;ли внутри туалет, душ и&nbsp;посуда?</summary><p>Да, санузел и&nbsp;тёплый душ находятся в&nbsp;самом куполе. Полотенца, посуда и&nbsp;чайная зона входят в&nbsp;стоимость проживания.</p></details>
+<details name="faq"><summary>Как устроена предоплата и&nbsp;перенос дат?</summary><p>Выберите даты и&nbsp;пришлите расчёт в&nbsp;ВК. До&nbsp;оплаты уточните сумму предоплаты и&nbsp;сроки переноса. Если планы изменились, напишите как можно раньше — проверим другие даты.</p></details>
+</div>
+</section>
 <section class="wrap block columns" id="contacts">
 <div><div class="label">Контакты</div><h2>Как добраться</h2>
 <p>От&nbsp;Красноярска — 20&nbsp;км в&nbsp;сторону п.&nbsp;Манский, район Манской петли. Машину можно оставить на&nbsp;территории. Позвоните перед выездом, подскажем поворот к&nbsp;куполу.</p>
@@ -96,5 +128,10 @@
 <p class="hint">Скопируем текст заявки и&nbsp;откроем ВК. Вставьте его в&nbsp;чат с&nbsp;Moon River и&nbsp;отправьте.</p>
 <div hidden class="manual"><textarea readonly aria-label="Текст заявки"></textarea><a href="https://vk.com" target="_blank" rel="noopener">Открыть ВК ↗</a></div><button class="btn primary"><svg aria-hidden="true" viewBox="0 0 24 24" class="vk"><path d="M1 5h4c.5 5 3 8 5 9V5h4v5c3-.3 5-4 5-5h4q-1 5-5 7 4 2 6 7h-4q-2-4-6-5v5Q2 19 1 5"/></svg> Отправить в&nbsp;ВК с&nbsp;этим расчётом</button></form>
 </dialog>
-<dialog id="viewer" aria-label="Просмотр фотографии"></dialog>
+<dialog id="viewer" aria-label="Просмотр фотографии">
+<button class="circle close" aria-label="Закрыть">×</button>
+<img src="assets/images/panorama.jpg" loading="lazy" alt="">
+<div class="caption" aria-live="polite"></div><div class="controls"><div class="counter" aria-live="polite"><span>01</span><i></i>04</div>
+<button class="circle prev" aria-label="Предыдущее фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+<button class="circle next" aria-label="Следующее фото"><svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div></dialog>
 </body></html>
